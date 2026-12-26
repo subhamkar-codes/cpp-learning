@@ -1,6 +1,6 @@
 # C++ Fundamentals
 
-This directory contains my C++ fundamentals learning journey, covering basic syntax, variables, data types, operators, control flow, functions, arrays, pointers, and other core programming concepts.
+This directory contains my C++ fundamentals learning journey, covering basic syntax, variables, data types, header files, operators, control flow, functions, arrays, pointers, and other core programming concepts.
 
 The goal is to develop a strong understanding of C++ through practical implementation, experimentation, and independent problem-solving.
 
@@ -8,15 +8,16 @@ The goal is to develop a strong understanding of C++ through practical implement
 
 | No. | Topic | Status |
 |---|---|---|
-| 01 | C++ Basics | In Progress |
-| 02 | Variables | In Progress |
-| 03 | Data Types | In Progress |
-| 04 | Operators and Expressions | Upcoming |
-| 05 | Conditional Statements | Upcoming |
-| 06 | Loops | Upcoming |
-| 07 | Functions | Upcoming |
-| 08 | Arrays and Strings | Upcoming |
-| 09 | Pointers and References | Upcoming |
+| 01 | C++ Basics | Completed |
+| 02 | Variables | Completed |
+| 03 | Data Types | Completed |
+| 04 | Header Files | Completed |
+| 05 | Operators and Expressions | In Progress |
+| 06 | Conditional Statements | Upcoming |
+| 07 | Loops | Upcoming |
+| 08 | Functions | Upcoming |
+| 09 | Arrays and Strings | Upcoming |
+| 10 | Pointers and References | Upcoming |
 
 *Topics and their ordering may evolve as learning progresses.*
 
